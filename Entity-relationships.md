@@ -1,5 +1,5 @@
 [vanlig länk till wiki](../wiki/Roadmap)
-[vanlig länk till readme](../blob/master/Readme.md)
+[vanlig länk till readme](Readme.md)
 
 
 https://github.com/Teknikos/FitnessApp/blob/master/README.md
