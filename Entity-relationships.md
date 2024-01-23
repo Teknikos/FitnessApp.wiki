@@ -1,3 +1,3 @@
-[Entity diagram draw.io](https://app.diagrams.net/?libs=general;er#HTeknikos%2FFitnessApp%2Fmaster%2FEntity%20Diagram.drawio)
 
-![Embedded svg](https://github.com/Teknikos/FitnessApp/blob/master/Entity%20Diagram.drawio.svg)]
+
+[![Test Embedding draw.io](./Entity%20Diagram.drawio.svg)](https://github.com/Teknikos/FitnessApp/blob/6992197f88398072480c044ced0a65deebe911a2/Entity%20Diagram.drawio.svg)
