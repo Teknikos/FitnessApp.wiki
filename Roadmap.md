@@ -1,6 +1,7 @@
 ### Step 1: Define Project Scope and Requirements
 - **Identify the core features and functionalities** of your fitness application.
-- **Gather requirements** for the user interface, user experience, and business logic.
+- **Gather requirements** for each feature (e.g., social media login, meal planning, exercise scheduling).
+- **Define user stories** that encapsulate the user experience for each feature.
 
 ### Step 2: Sketch Data Model and Entity Relationships
 - **Design a high-level data model** including entities like User, Workout, Exercise, etc.
