@@ -1,5 +1,3 @@
-# Roadmap #
-
 ### Step 1: Define Project Scope and Requirements
 - **Identify the core features and functionalities** of your fitness application.
 - **Gather requirements** for the user interface, user experience, and business logic.
