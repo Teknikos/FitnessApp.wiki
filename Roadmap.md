@@ -12,7 +12,7 @@
 - **Initialize a new project** in React Native using Expo and a .NET project for your backend.
 
 ### Step 4: Implement Backend with .NET
-- **Create a basic .NET API** using the MVC pattern.
+- **Create a basic .NET API** using the Mediator pattern. (Queries och Commands. Orchestrator and UnitOfWork for the transaction)
 - **Set up Entity Framework** with SQLite for initial development.
 - **Implement OAuth2 authentication** for user login and registration.
 
